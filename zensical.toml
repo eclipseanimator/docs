@@ -21,6 +21,7 @@ nav = [
       ] }
   ]},
   { "Features" = [
+      "features/animation-events.md"
       "features/annotations.md",
       "features/blender-tools.md",
       "features/camera-tools.md",
