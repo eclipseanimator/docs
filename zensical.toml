@@ -1,4 +1,4 @@
-[project]
+  [project]
 site_url = "https://eclipseanimator.com/"
 site_name = "Eclipse Animator"
 site_description = "The flagship animation plugin for Roblox."
@@ -21,6 +21,7 @@ nav = [
       ] }
   ]},
   { "Features" = [
+      "features/animation-events.md",
       "features/annotations.md",
       "features/blender-tools.md",
       "features/camera-tools.md",
