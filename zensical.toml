@@ -12,9 +12,15 @@ edit_uri = "edit/main/docs/"
 
 nav = [
   { "Home" = "index.md" },
-  { "Get Started" = "get-started.md" },
+  { "Get Started" = [
+      "get-started.md",
+      { "Migrate" = [
+          "migrate/roblox.md",
+          "migrate/moon-animator.md",
+          "migrate/blender.md",
+      ] }
+  ]},
   { "Features" = [
-      "features/index.md",
       "features/annotations.md",
       "features/blender-tools.md",
       "features/camera-tools.md",
@@ -30,14 +36,6 @@ nav = [
       "features/physics.md",
       "features/unparenting.md",
       "features/vfx-preview.md",
-  ] },
-  { "Guides" = [
-      "guides/index.md",
-      { "Migrating" = [
-          "guides/migrating/roblox.md",
-          "guides/migrating/moon-animator.md",
-          "guides/migrating/blender.md",
-      ] },
   ] },
   { "Addons" = [
       "addons/blender.md",
